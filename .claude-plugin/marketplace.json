@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/marketplace/marketplace.schema.json",
+  "name": "code-pattern-skill",
+  "version": "1.0.0",
+  "owner": {
+    "name": "ak68a",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Design pattern recognition and recommendation. Scans codebases for opportunities to apply 23 GoF design patterns and provides implementation guidance."
+  },
+  "plugins": [
+    {
+      "name": "code-pattern",
+      "description": "Design pattern recognition and recommendation. Analyzes codebases for opportunities to apply 23 GoF design patterns across creational, structural, and behavioral categories — then provides implementation guidance.",
+      "repository": "https://github.com/ak68a/code-pattern-skill",
+      "version": "1.0.0",
+      "author": {
+        "name": "ak68a",
+        "email": ""
+      },
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "design-patterns",
+        "architecture",
+        "code-quality",
+        "gang-of-four",
+        "creational-patterns",
+        "structural-patterns"
+      ],
+      "tags": [
+        "design-patterns",
+        "architecture",
+        "code-quality",
+        "gang-of-four",
+        "creational-patterns",
+        "structural-patterns"
+      ],
+      "source": "./",
+      "skills": [
+        "./code-pattern-skill"
+      ],
+      "strict": false
+    }
+  ]
+}

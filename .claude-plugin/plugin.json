@@ -1,0 +1,24 @@
+{
+  "name": "code-pattern",
+  "version": "1.0.0",
+  "description": "Design pattern recognition and recommendation. Analyzes codebases for opportunities to apply 23 GoF design patterns and provides implementation guidance.",
+  "author": {
+    "name": "ak68a",
+    "email": ""
+  },
+  "repository": "https://github.com/ak68a/code-pattern-skill",
+  "license": "MIT",
+  "keywords": [
+    "design-patterns",
+    "architecture",
+    "code-quality",
+    "creational-patterns",
+    "structural-patterns",
+    "behavioral-patterns",
+    "gang-of-four",
+    "best-practices"
+  ],
+  "skills": [
+    "./code-pattern-skill"
+  ]
+}
